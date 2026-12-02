@@ -1,4 +1,4 @@
 {
-  "version": "2.6.0",
-  "notes": "Multi-keyword search across loot names, locations, rewards and instructions, with common aliases and relevance ranking."
+  "version": "2.7.0",
+  "notes": "Published game-grid references and additional matched community quest locations. Poster markers remain regional until calibrated."
 }
