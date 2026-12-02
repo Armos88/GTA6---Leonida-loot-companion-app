@@ -1,4 +1,4 @@
 {
-  "version": "2.7.0",
-  "notes": "Published game-grid references and additional matched community quest locations. Poster markers remain regional until calibrated."
+  "version": "2.8.0",
+  "notes": "Local coordinate-aligned community map, individual role-coded markers and automatic zoom. Community positions not independently replay-tested."
 }
